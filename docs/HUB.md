@@ -12,3 +12,9 @@ This is the stable index for this owner-controlled repository. Existing source d
 | Portfolio-wide index | [Portfolio hub](https://github.com/laqaer/portfolio-ops/tree/main/docs/hub) |
 
 For each material change, update the affected canonical document and link the issue, PR, revision and verification. Distinguish implemented, merged, deployed, verified and released. Follow the [shared documentation standard](https://github.com/laqaer/agent-config/blob/main/docs/documentation-hub.md).
+
+## Worked examples
+
+[Moon comparison and reading preview](../README.md#try-it-with-the-moon) · [Contribution #2](https://github.com/laqaer/charting-stars-claude-plugin/pull/2) · [Source 814aa360](https://github.com/laqaer/charting-stars-claude-plugin/commit/814aa36038ea5f430698aaaf8d41eb34aba42865)
+
+On December 24, 2026 the public Moon page, comparison and sample returned HTTP 200. The comparison and excerpt anchors were present. This documentation change does not release new plugin code or record a purchase.
